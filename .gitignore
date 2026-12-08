@@ -1,0 +1,7 @@
+# Secret bot token - never commit
+.env
+
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.pyc
