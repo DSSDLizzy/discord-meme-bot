@@ -19,6 +19,7 @@ Reddit (r/memes, r/wholesomememes, r/dankmemes, r/ProgrammerHumor) via
    On Windows you can just double-click `start.bat`.
 
 Step-by-step guide in Polish: [INSTRUKCJA.md](INSTRUKCJA.md).
+Running 24/7 on a Linux server (systemd), in Polish: [HOSTING.md](HOSTING.md).
 
 Memes are filtered by Reddit's NSFW/spoiler flags; that depends on Reddit tagging, so it is not
 a perfect filter.
