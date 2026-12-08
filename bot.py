@@ -89,6 +89,14 @@ memes = MemeSource()
 async def on_ready() -> None:
     await client.change_presence(activity=discord.Game(name=TRIGGER))
     print(f"Bot działa jako {client.user}. Napisz na kanale: {TRIGGER}")
+    perms = discord.Permissions(view_channel=True, send_messages=True,
+                                embed_links=True, read_message_history=True)
+    invite = discord.utils.oauth_url(client.user.id, permissions=perms, scopes=("bot",))
+    if client.guilds:
+        print("Serwery, na których jest bot: " + ", ".join(g.name for g in client.guilds))
+    else:
+        print("UWAGA: bota nie ma na żadnym serwerze. Otwórz ten link i dodaj go:")
+    print(f"Link do dodania bota: {invite}")
 
 
 @client.event
